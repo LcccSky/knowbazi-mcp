@@ -1,0 +1,33 @@
+{
+  "name": "knowbazi-mcp",
+  "version": "1.0.0",
+  "description": "Astronomical True Solar Time, 24 Solar Terms (315-deg Li Chun), and Four Pillars of Destiny (BaZi) Model Context Protocol (MCP) server.",
+  "homepage": "https://knowbazi.com",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "knowbazi-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node index.mjs --self-test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bazi",
+    "four-pillars",
+    "chinese-astrology",
+    "true-solar-time",
+    "ephemeris",
+    "solar-terms"
+  ],
+  "author": {
+    "name": "KnowBaZi Ephemeris Lab",
+    "url": "https://knowbazi.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
