@@ -1,11 +1,22 @@
 # KnowBaZi MCP Server (`knowbazi-mcp`)
 
+[![knowbazi-mcp MCP server](https://glama.ai/mcp/servers/LcccSky/knowbazi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/LcccSky/knowbazi-mcp)
+
 A zero-dependency **Model Context Protocol (MCP)** server providing deterministic **True Solar Time calibration** (longitude offset + Spencer Equation of Time + Daylight Saving Time stripping), **TCM 12-Organ Meridian Clock windows**, and **315.00° *Li Chun* Solar Year transitions** for Four Pillars of Destiny (*BaZi*) and classical Chinese astrology workflows.
 
 - **Official Web Workbench**: [KnowBaZi — True Solar Time BaZi Calculator](https://knowbazi.com)
 - **Astronomical Methodology Specification**: [KnowBaZi Ephemeris v2.4.0 Methodology](https://knowbazi.com/methodology)
 - **2027 Ding-Wei Fire Goat Reference**: [2027 Fire Goat Solar-Term Forecast](https://knowbazi.com/2027-bazi-forecast)
 - **Dual-Chart 16-Character Synastry**: [Chinese Zodiac & BaZi Compatibility Calculator](https://knowbazi.com/chinese-zodiac-compatibility-calculator)
+
+---
+
+## Try Online on Glama
+
+`knowbazi-mcp` is verified and indexed on the **[Glama MCP Directory (KnowBaZi MCP Server)](https://glama.ai/mcp/servers/LcccSky/knowbazi-mcp)** with a Grade **A** quality and license rating. Before installing locally, you can visit the Glama listing to:
+
+- Browse the server's exposed tools, JSON schemas, and automated quality score on [Glama (`LcccSky/knowbazi-mcp`)](https://glama.ai/mcp/servers/LcccSky/knowbazi-mcp)
+- Test the server interactively online in your browser using the [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
